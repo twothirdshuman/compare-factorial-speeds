@@ -25,12 +25,13 @@ def main():
     # Commands without arguments
     base_commands = [
         "./new/new",
+        "./old/old",
         "python3 ./python/main.py"
     ]
 
     # Arguments to test with each command
     test_args = [str(n) for n in range(10, 1010, 10)]
-    test_args.extend([str(n) for n in range(1000, 21000, 100)])
+    test_args.extend([str(n) for n in range(1000, 3100, 100)])
 
     for base_cmd in base_commands:
         print(f"\n=== Command: {base_cmd} ===")
